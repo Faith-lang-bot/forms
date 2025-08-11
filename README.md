@@ -30,3 +30,5 @@ The *Library Management System* is a MySQL-based project that allows the managem
 
 1. Clone this repository:
    git clone:
+
+(erd.jpg)[Library management system erd]!
