@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced HTML5 Form Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f7f7f7;
+            line-height: 1.6;
+        }
+        header, section, footer {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        fieldset {
+            border: 1px solid #ccc;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+        input[type="submit"], input[type="reset"] {
+            width: auto;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Hobbies & Profile</h1>
+    <p>Welcome! This page showcases lists, tables, media, and a user-friendly HTML5 form with validation.</p>
+</header>
+
+<section>
+    <h2>My Top 5 Hobbies</h2>
+    <ol>
+        <li>Reading books</li>
+        <li>Photography</li>
+        <li>Cycling</li>
+        <li>Cooking</li>
+        <li>Traveling</li>
+    </ol>
+</section>
+
+<section>
+    <h2>Favorite Fruit</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Fruit</th>
+                <th>Calories (per 100g)</th>
+                <th>Vitamin C (%)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Orange</td>
+                <td>47</td>
+                <td>89%</td>
+            </tr>
+            <tr>
+                <td>Banana</td>
+                <td>89</td>
+                <td>15%</td>
+            </tr>
+            <tr>
+                <td>Strawberry</td>
+                <td>33</td>
+                <td>97%</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section>
+    <h2>Media Section</h2>
+    <figure>
+        <img src=pascal.jpg alt="Sample Image">
+        <figcaption>Sample placeholder image.</figcaption>
+    </figure>
+    <audio controls>
+        <source src="sample-audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <video controls width="300">
+        <source src="sample-video.mp4" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+</section>
+
+<section>
+    <h2>Registration Form</h2>
+    <form action="#" method="post">
+        
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required minlength="3">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Account Details</legend>
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Choose a username" required pattern="[A-Za-z0-9]{5,}">
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required minlength="6">
+
+            <label for="confirm-password">Confirm Password:</label>
+            <input type="password" id="confirm-password" name="confirm-password" required minlength="6">
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferences</legend>
+            <label for="color">Favorite Color:</label>
+            <input type="color" id="color" name="color">
+
+            <label for="country">Country:</label>
+            <select id="country" name="country" required>
+                <option value="">--Select--</option>
+                <option value="kenya">Kenya</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+            </select>
+
+            <label>Newsletter Subscription:</label>
+            <input type="radio" id="yes" name="newsletter" value="yes" required>
+            <label for="yes">Yes</label>
+            <input type="radio" id="no" name="newsletter" value="no">
+            <label for="no">No</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Comments</legend>
+            <textarea name="comments" placeholder="Write your comments here..." rows="4"></textarea>
+        </fieldset>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 My Web Page</p>
+</footer>
+
+</body>
+</html>
